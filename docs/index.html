@@ -51,6 +51,9 @@ main li::marker { color: var(--orange); }
 
 aside dt { color: var(--orange); font-weight: 600; font-size: .94rem; }
 aside dd + dt { margin-top: .7rem; }
+.skills ul { display: flex; flex-wrap: wrap; gap: .2rem 1rem; list-style: none; padding: 0; margin: .15rem 0 0; }
+.skills li { display: inline-flex; align-items: center; gap: .4rem; margin: 0; white-space: nowrap; }
+.skills img { width: 1.125rem; height: 1.125rem; object-fit: contain; }
 .lang div { display: flex; justify-content: space-between; gap: 1rem; }
 .lang dt { color: inherit; font-weight: 400; font-size: inherit; }
 .lang dd { color: var(--muted); }
@@ -191,11 +194,52 @@ blockquote { font-style: italic; color: var(--navy); margin-bottom: .4rem; }
     <aside>
       <section>
         <h2>Technologien</h2>
-        <dl>
-          <dt>Sehr sicher</dt><dd>JavaScript, HTML, SQL, Vue</dd>
-          <dt>Sicher</dt><dd>TypeScript, Python, CSS, NoSQL, React, Docker, Jest, Git</dd>
-          <dt>Gute Kenntnisse</dt><dd>Java, Angular, Ruby on Rails, Express.js, FastAPI, Cypress, Linux, VMware, npm, pnpm</dd>
-          <dt>Grundkenntnisse</dt><dd>Scala, PHP, VirtualBox</dd>
+        <dl class="skills">
+          <dt>Sehr sicher</dt>
+          <dd>
+            <ul>
+              <li><img src="logos/javascript.svg" width="18" height="18" alt="">JavaScript</li>
+              <li><img src="logos/html.svg" width="18" height="18" alt="">HTML</li>
+              <li><img src="logos/sql.svg" width="18" height="18" alt="">SQL</li>
+              <li><img src="logos/vue.svg" width="18" height="18" alt="">Vue</li>
+            </ul>
+          </dd>
+          <dt>Sicher</dt>
+          <dd>
+            <ul>
+              <li><img src="logos/typescript.svg" width="18" height="18" alt="">TypeScript</li>
+              <li><img src="logos/python.svg" width="18" height="18" alt="">Python</li>
+              <li><img src="logos/css.svg" width="18" height="18" alt="">CSS</li>
+              <li><img src="logos/nosql.svg" width="18" height="18" alt="">NoSQL</li>
+              <li><img src="logos/react.svg" width="18" height="18" alt="">React</li>
+              <li><img src="logos/docker.svg" width="18" height="18" alt="">Docker</li>
+              <li><img src="logos/jest.svg" width="18" height="18" alt="">Jest</li>
+              <li><img src="logos/git.svg" width="18" height="18" alt="">Git</li>
+            </ul>
+          </dd>
+          <dt>Gute Kenntnisse</dt>
+          <dd>
+            <ul>
+              <li><img src="logos/java.svg" width="18" height="18" alt="">Java</li>
+              <li><img src="logos/angular.svg" width="18" height="18" alt="">Angular</li>
+              <li><img src="logos/rails.svg" width="18" height="18" alt="">Ruby on Rails</li>
+              <li><img src="logos/express.svg" width="18" height="18" alt="">Express.js</li>
+              <li><img src="logos/fastapi.svg" width="18" height="18" alt="">FastAPI</li>
+              <li><img src="logos/cypress.svg" width="18" height="18" alt="">Cypress</li>
+              <li><img src="logos/npm.svg" width="18" height="18" alt="">npm</li>
+              <li><img src="logos/linux.png" width="18" height="18" alt="">Linux</li>
+              <li><img src="logos/vmware.svg" width="18" height="18" alt="">VMware</li>
+              <li><img src="logos/pnpm.svg" width="18" height="18" alt="">pnpm</li>
+            </ul>
+          </dd>
+          <dt>Grundkenntnisse</dt>
+          <dd>
+            <ul>
+              <li><img src="logos/scala.svg" width="18" height="18" alt="">Scala</li>
+              <li><img src="logos/php.svg" width="18" height="18" alt="">PHP</li>
+              <li><img src="logos/virtualbox.svg" width="18" height="18" alt="">VirtualBox</li>
+            </ul>
+          </dd>
         </dl>
       </section>
       <section>

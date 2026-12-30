@@ -4,6 +4,8 @@ Applikationsentwickler EFZ aus Kloten. Ich baue Webapplikationen, die Handarbeit
 
 **Ich suche eine Stelle als Applikationsentwickler.**
 
+📄 [Mein Lebenslauf als Webseite](https://otterstokstaartje.github.io/OtterStokstaartje/)
+
 ## Woran ich gearbeitet habe
 
 **Lernjournal** (firmenintern, in der Lehre)<br>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yannick Schönhaar, Applikationsentwickler EFZ: Lebenslauf</title>
+<meta name="description" content="Lebenslauf von Yannick Schönhaar, Informatiker EFZ Applikationsentwicklung aus Kloten. Full-Stack-Entwickler für Webapplikationen.">
+<meta name="theme-color" content="#14294b">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Yannick Schönhaar, Applikationsentwickler EFZ">
+<meta property="og:description" content="Full-Stack-Entwickler für Webapplikationen, vom Datenmodell über das Backend bis zur Oberfläche.">
+<meta property="og:url" content="https://otterstokstaartje.github.io/OtterStokstaartje/">
+<meta property="og:image" content="https://otterstokstaartje.github.io/OtterStokstaartje/foto.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314294b'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='15' fill='%23ffb48a'%3EYS%3C/text%3E%3C/svg%3E">
+<style>
+@font-face { font-family: Inter; src: url(fonts/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --navy: #14294b; --orange: #d94a00; --text: #26303d; --muted: #5b6675; --line: #d9dfe7; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 1rem/1.6 Inter, system-ui, sans-serif; color: var(--text); background: #fff; }
+a { color: inherit; text-underline-offset: .2em; }
+a:hover { color: var(--orange); }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 2px; }
+.wrap { max-width: 67rem; margin: 0 auto; padding-inline: clamp(1.25rem, 5vw, 3rem); }
+
+header { background: var(--navy); color: #fff; padding-block: clamp(2rem, 5vw, 3.25rem); }
+header .wrap { display: flex; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+header img { flex: none; width: clamp(7.5rem, 17vw, 11rem); height: auto; aspect-ratio: 1; border-radius: 50%; border: 4px solid #fff; }
+h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
+.role { font-size: clamp(1.05rem, 2.2vw, 1.3rem); font-weight: 600; line-height: 1.35; color: #ffb48a; margin: .5rem 0 .9rem; }
+.intro { max-width: 40rem; }
+
+.contact { border-bottom: 1px solid var(--line); }
+.contact ul { display: flex; flex-wrap: wrap; gap: .4rem 2.25rem; list-style: none; padding-block: .95rem; font-size: .95rem; font-weight: 500; }
+
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem 2rem; padding-block: 2.25rem; }
+.facts strong { display: block; font-size: 1.6rem; line-height: 1.25; letter-spacing: -.01em; color: var(--orange); }
+.facts span { display: block; font-size: .92rem; line-height: 1.45; color: var(--muted); }
+
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; gap: 3rem 4rem; padding-bottom: 4rem; }
+section + section { margin-top: 2.75rem; }
+h2 { font-size: 1.4rem; line-height: 1.25; letter-spacing: -.01em; color: var(--navy); margin-bottom: 1rem; }
+h3 { font-size: 1.06rem; line-height: 1.4; }
+.sub { color: var(--muted); font-size: .94rem; line-height: 1.5; }
+article + article { margin-top: 1.75rem; }
+main ul { padding-left: 1.15rem; margin-top: .4rem; }
+main li { margin-bottom: .2rem; }
+main li::marker { color: var(--orange); }
+.tech { margin-top: .4rem; font-size: .92rem; font-weight: 600; color: var(--navy); }
+.step { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: .1rem 1rem; }
+.when { color: var(--muted); font-size: .94rem; line-height: 1.6; }
+
+aside dt { color: var(--orange); font-weight: 600; font-size: .94rem; }
+aside dd + dt { margin-top: .7rem; }
+.lang div { display: flex; justify-content: space-between; gap: 1rem; }
+.lang dt { color: inherit; font-weight: 400; font-size: inherit; }
+.lang dd { color: var(--muted); }
+blockquote { font-style: italic; color: var(--navy); margin-bottom: .4rem; }
+
+@media (max-width: 52rem) {
+  .cols { grid-template-columns: minmax(0, 1fr); }
+  .facts { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 36rem) {
+  header .wrap { flex-direction: column; align-items: flex-start; }
+  .contact ul { flex-direction: column; }
+  .step { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  @page { size: A4; margin: 12mm 0; }
+  @page :first { margin-top: 0; }
+  body { font-size: 9.5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  article, .step, aside section { break-inside: avoid; }
+  h2 { break-after: avoid; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="foto.jpg" width="480" height="480" alt="Porträt von Yannick Schönhaar">
+    <div>
+      <h1>Yannick Schönhaar</h1>
+      <p class="role">Informatiker EFZ Applikationsentwicklung</p>
+      <p class="intro">Full-Stack-Entwickler für Webapplikationen, vom Datenmodell über das Backend bis zur Oberfläche. Dazu Praxis im Betrieb und Support von IT- und Kommunikationssystemen aus der Rekrutenschule als Telematiker.</p>
+    </div>
+  </div>
+</header>
+
+<nav class="contact" aria-label="Kontakt">
+  <ul class="wrap">
+    <li>Kloten</li>
+    <li><a href="https://www.linkedin.com/in/yannick-schoenhaar">Kontakt über LinkedIn</a></li>
+    <li><a href="https://github.com/OtterStokstaartje">github.com/OtterStokstaartje</a></li>
+  </ul>
+</nav>
+
+<main class="wrap">
+  <div class="facts">
+    <p><strong>Full Stack</strong><span>Vue und React, Express.js und FastAPI</span></p>
+    <p><strong>4 Jahre</strong><span>Praxis in der Lehre bei der Rafisa Informatik GmbH</span></p>
+    <p><strong>Note 5.0</strong><span>in den praktischen Arbeiten, Gesamtnote EFZ 4.9</span></p>
+    <p><strong>30 bis 40</strong><span>Lernende arbeiten mit dem Lernjournal</span></p>
+  </div>
+
+  <div class="cols">
+    <div>
+      <section>
+        <h2>Projekte aus der Lehre</h2>
+        <article>
+          <h3>Lernjournal: zentrale Plattform statt verstreuter Dateien</h3>
+          <p class="sub">Interne Webapplikation für Lernende an mehreren Standorten, weiterhin im Einsatz</p>
+          <ul>
+            <li>Lernende finden Einträge schneller, dank der Suche über Metadaten, die ich als Abschlussarbeit (IPA) entwickelt habe</li>
+            <li>Auf einen Blick ist klar, wer sein Lernjournal noch schreiben oder verbessern muss, dank einer neuen Übersicht</li>
+            <li>Datenbankmigrationen und Skript für realistische Testdaten entwickelt</li>
+          </ul>
+          <p class="tech">Vue, TypeScript, JavaScript, Express.js, Java, MongoDB</p>
+        </article>
+        <article>
+          <h3>Inventar-Tool: Hardware-Bestand digital statt von Hand</h3>
+          <p class="sub">Internes Teamprojekt, löst eine manuell geführte Liste ab</p>
+          <ul>
+            <li>Sofort sichtbar, was vorhanden, defekt oder zu bestellen ist</li>
+            <li>Dafür das Backend mit FastAPI gebaut, am Datenbankmodell mitgearbeitet und wiederverwendbare React-Komponenten entwickelt</li>
+          </ul>
+          <p class="tech">React, Python, FastAPI, SQL</p>
+        </article>
+        <article>
+          <h3>ABA-Parents</h3>
+          <p class="sub">Website für einen externen Kunden</p>
+          <ul>
+            <li>Anforderungen direkt mit dem Kunden aufgenommen und geklärt</li>
+            <li>Eigene WordPress-Vorlage mit individueller Sidebar entwickelt</li>
+          </ul>
+          <p class="tech">WordPress, PHP</p>
+        </article>
+        <article>
+          <h3>Smarter Spiegel: Konzept gegen Retouren im Onlinehandel</h3>
+          <p class="sub">Schulprojekt im Dreierteam, Idee und Pitch</p>
+          <ul>
+            <li>Lösung entworfen, die Grösse und Umfang misst und Kleider virtuell anprobieren lässt</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>Code zum Anschauen</h2>
+        <article>
+          <h3><a href="https://github.com/OtterStokstaartje/coworking-space-api">Coworking-Space-API</a></h3>
+          <p class="sub">Räume buchen mit Benutzerrollen und Login, Schulprojekt als Einzelarbeit</p>
+          <p class="tech">Java, Quarkus, PostgreSQL</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/OtterStokstaartje/task-api">Task-API</a></h3>
+          <p class="sub">Aufgaben verwalten mit Login und OpenAPI-Beschreibung, Schulprojekt</p>
+          <p class="tech">Node.js, Express.js</p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Werdegang</h2>
+        <article class="step">
+          <p class="when">seit 06.2026</p>
+          <div>
+            <h3>Berufliche Orientierung und Stellensuche</h3>
+            <p class="sub">Ziel: Einstieg als Applikationsentwickler</p>
+          </div>
+        </article>
+        <article class="step">
+          <p class="when">01.2026 – 05.2026</p>
+          <div>
+            <h3>Rekrutenschule als Telematiker</h3>
+            <p class="sub">Schweizer Armee, Kaserne Auenfeld, Frauenfeld</p>
+            <ul>
+              <li>Betrieb und Support mobiler Kommunikationssysteme</li>
+              <li>Temporäre IT-Infrastrukturen in Betrieb genommen</li>
+              <li>Störungen systematisch gesucht und behoben</li>
+            </ul>
+          </div>
+        </article>
+        <article class="step">
+          <p class="when">08.2021 – 08.2025</p>
+          <div>
+            <h3>Lehre Informatiker EFZ Applikationsentwicklung</h3>
+            <p class="sub">Rafisa Informatik GmbH, Dietikon<br>Technische Berufsschule Zürich<br>Note 5.5: Benutzeroberflächen, Geschäftsprozesse</p>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <aside>
+      <section>
+        <h2>Technologien</h2>
+        <dl>
+          <dt>Sehr sicher</dt><dd>JavaScript, HTML, SQL, Vue</dd>
+          <dt>Sicher</dt><dd>TypeScript, Python, CSS, NoSQL, React, Docker, Jest, Git</dd>
+          <dt>Gute Kenntnisse</dt><dd>Java, Angular, Ruby on Rails, Express.js, FastAPI, Cypress, Linux, VMware, npm, pnpm</dd>
+          <dt>Grundkenntnisse</dt><dd>Scala, PHP, VirtualBox</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Sprachen</h2>
+        <dl class="lang">
+          <div><dt>Deutsch</dt><dd>Muttersprache</dd></div>
+          <div><dt>Englisch</dt><dd>sehr gut</dd></div>
+          <div><dt>Niederländisch</dt><dd>gut</dd></div>
+          <div><dt>Französisch</dt><dd>Grundkenntnisse</dd></div>
+        </dl>
+      </section>
+      <section>
+        <h2>Aus dem Lehrzeugnis</h2>
+        <blockquote>«Seine Arbeitsergebnisse waren, auch bei wechselnden Anforderungen und unter schwierigen Bedingungen, stets von guter Qualität.»</blockquote>
+        <p class="sub">Rafisa Informatik GmbH</p>
+      </section>
+      <section>
+        <h2>Persönliches</h2>
+        <p>Schweiz und Niederlande<br>Führerausweis B und A1</p>
+      </section>
+      <section>
+        <h2>Interessen</h2>
+        <p>Unihockey (7 Jahre bei den Kloten-Dietlikon Jets), Skifahren, Schwimmen, Reisen</p>
+      </section>
+    </aside>
+  </div>
+</main>
+</body>
+</html>
